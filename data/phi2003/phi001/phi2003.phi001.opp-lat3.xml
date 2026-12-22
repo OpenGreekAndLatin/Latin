@@ -113,7 +113,7 @@ replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])"
 </teiHeader>
 
 <text xml:lang="lat">
-<body xml:base="phi2003.phi001.opp-lat3.xml">
+    <body xml:base="urn:cts:latinLit:phi2003.phi001.opp-lat3">
     <div type="edition" n="urn:cts:latinLit:phi2003.phi001.opp-lat3" xml:lang="lat">
 
 <div type="textpart" subtype="book" xml:base="urn:cts:latinLit:phi2003.phi001.opp-lat3" n="1">

@@ -98,7 +98,7 @@ replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div//tei:div[@n='$1'])
 </teiHeader>
 
 <text xml:lang="lat">
-<body xml:base="phi2003.phi003.opp-lat2.xml">
+ <body xml:base="urn:cts:latinLit:phi2003.phi003.opp-lat2">
 <div type="edition" n="urn:cts:latinLit:phi2003.phi003.opp-lat2" xml:lang="lat">
 <div type="textpart" subtype="paragraph" xml:base="urn:cts:latinLit:phi2003.phi003.opp-lat2" n="1">
 <p><pb facs="apicapic_412927675_0079"/>Breuis pimentorum que in domo esse debeant ut condimentis nihil desit: crocu, piper, zingiber, lasar, foliu, baca murre, costu, cariofilu, spica indica, addena, cardamomu, spica nardi. </p></div>
