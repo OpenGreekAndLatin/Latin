@@ -94,7 +94,7 @@
     </teiHeader>
     
     <text xml:lang="lat"> 
-        <body xml:base="stoa0367.stoa001.ogl-lat1.xml">
+        <body xml:base="urn:cts:latinLit:stoa0367.stoa001.ogl-lat1">
             <div type="edition" n="urn:cts:latinLit:stoa0367.stoa001.ogl-lat1" xml:lang="lat">
                 <pb edRef="1a" facs="4013894_0039"/>
 <div type="textpart" subtype="book" xml:base="urn:cts:latinLit:stoa0367.stoa001.ogl-lat1" n="1"> 

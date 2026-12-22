@@ -106,7 +106,7 @@
 </teiHeader>
   
 <text xml:lang="lat">
-<body xml:base="phi2003.phi002.opp-lat2.xml">
+ <body xml:base="urn:cts:latinLit:phi2003.phi002.opp-lat2">
 <div type="edition" n="urn:cts:latinLit:phi2003.phi002.opp-lat2" xml:lang="lat">
 <div type="textpart" subtype="chapter" xml:base="urn:cts:latinLit:phi2003.phi002.opp-lat2" n="1">
 <div type="textpart" subtype="section" xml:base="urn:cts:latinLit:phi2003.phi002.opp-lat2:1" n="1">
